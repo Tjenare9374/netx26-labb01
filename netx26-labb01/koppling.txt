@@ -1,0 +1,14 @@
+## Koppling till hotanalysen
+
+Yrkesrollerna kan båda bidra till att hantera phishinghotet, men på olika
+sätt.
+
+En SOC-analytiker kan upptäcka misstänkta inloggningar, analysera loggar
+och undersöka om ett användarkonto har blivit komprometterat.
+
+En IT-säkerhetstekniker kan istället arbeta förebyggande genom att
+implementera MFA, konfigurera säkerhetslösningar och begränsa användares
+behörigheter.
+
+Det visar hur olika cybersäkerhetsroller kan komplettera varandra i
+arbetet med att minska en organisations säkerhetsrisker.
